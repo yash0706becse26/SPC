@@ -8,9 +8,9 @@ struct StudentRecord {
  
 int main() {
     struct StudentRecord s[3] = {
-        {489, "Gourav", 92.5},
-        {490, "Simran", 87.0},
-        {491, "Tanvir", 81.5}
+        {101, "Rohan", 89.5},
+        {102, "Priya", 94.0},
+        {103, "Kabir", 81.5}
     };
  
     printf("--- CSE Student List ---\n");
